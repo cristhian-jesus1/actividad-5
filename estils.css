@@ -1,0 +1,112 @@
+* {
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    height: 100vh;
+    width: 100vw;
+    overflow-x: hidden;
+    overflow-y: auto;
+}
+/* NO RECORDABA COMO OCULTAR LO DEL SCROLL ASI QUE LO PREGUNTE AL CHAT */
+body::-webkit-scrollbar {
+    display: none;
+}
+
+#main-container {
+    width: 30%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    margin-left: 33%;
+    padding: 40px;
+    border: 15px solid rgb(70, 179, 215);
+    border-radius: 10px;
+}
+
+#container1 {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#img {
+    background-image: url(./assets/img1.jpg);
+        background-size: cover;
+        background-position: center center;
+        background-repeat: no-repeat;
+    width: 280px;
+    height: 320px;
+}
+
+#container2 {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    display: grid;
+    grid-template-columns: repeat(3, 110px);
+    grid-template-rows: repeat(2, 110px);
+    gap: 15px;
+}
+
+#container2 span {
+    width: 110px;
+    height: 110px;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 56px;
+    font-weight: bold;
+    font-family: Arial;
+    color: black;
+}
+
+#container2 span:nth-child(1) {
+    background-color: #d32f2f;
+}
+
+#container2 span:nth-child(2) {
+    background-color: #1565c0;
+}
+
+#container2 span:nth-child(3) {
+    background-color: #2e7d32;
+}
+
+#container2 span:nth-child(4) {
+    background-color: #f57c00;
+}
+
+#container2 span:nth-child(5) {
+    background-color: #fdd835;
+}
+
+#container2 span:nth-child(6) {
+    background-color: #7b1fa2;
+}
+
+
+#container2 span:nth-child(5)::before {
+    font-size: 72px;
+}
+
+#elementos{
+    width: 15vw;
+    height: 5vh;
+    margin-top: 2%;
+    margin-left: 40%;
+    margin-bottom: 10%;
+    background-color: rgb(58, 203, 58);
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
